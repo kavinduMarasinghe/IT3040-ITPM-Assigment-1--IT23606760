@@ -1,8 +1,60 @@
-
-# Playwright
+# ===============================
+# Node modules
+# ===============================
 node_modules/
-/test-results/
-/playwright-report/
-/blob-report/
-/playwright/.cache/
-/playwright/.auth/
+
+# ===============================
+# Playwright
+# ===============================
+test-results/
+playwright-report/
+playwright/.cache/
+blob-report/
+html-report/
+
+# Screenshots & videos (optional)
+screenshots/
+videos/
+trace.zip
+
+# ===============================
+# Logs
+# ===============================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===============================
+# Environment variables
+# ===============================
+.env
+.env.local
+.env.*
+
+# ===============================
+# Build / coverage
+# ===============================
+dist/
+build/
+coverage/
+.cache/
+
+# ===============================
+# IDE / Editor
+# ===============================
+.vscode/
+.idea/
+
+# ===============================
+# OS files
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# Misc
+# ===============================
+*.tmp
+*.swp
